@@ -50,7 +50,7 @@ const Certifications = () => {
           className="relative pt-4 flex flex-col items-center gap-4"
         >
           <div className="text-gray-400 text-sm font-light text-center max-w-md">
-            I have earned {certifications.length} professional certifications across Cyber Security, Networking, and Software Development.
+            I have earned {certifications.length} professional certifications across Web Development, Artificial Intelligence, Software Development and Cloud.
           </div>
           
           <Button 

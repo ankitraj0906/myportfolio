@@ -29,7 +29,7 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-6 flex items-center justify-between">
         <div className="text-2xl font-bold tracking-tighter">
           <Link to="home" smooth={true} duration={500} className="cursor-pointer">
-            <span className="text-white">Sumit</span>
+            <span className="text-white">Ankit</span>
             <span className="text-[var(--color-neon-blue)]">.</span>
           </Link>
         </div>

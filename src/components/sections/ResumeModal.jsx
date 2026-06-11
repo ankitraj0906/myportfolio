@@ -37,7 +37,7 @@ const ResumeModal = ({ isOpen, onClose }) => {
             <div className="flex items-center gap-3">
               <div className="w-8 h-8 bg-red-500 rounded flex items-center justify-center font-bold text-xs text-white">PDF</div>
               <div>
-                <h2 className="text-xl font-bold text-white tracking-tight leading-none">Sumit_Sulabh_Resume.pdf</h2>
+                <h2 className="text-xl font-bold text-white tracking-tight leading-none">Ankit_Raj_Resume.pdf</h2>
                 <p className="text-gray-500 text-[10px] uppercase tracking-widest mt-1">High-Fidelity Document Viewer</p>
               </div>
             </div>
@@ -51,7 +51,7 @@ const ResumeModal = ({ isOpen, onClose }) => {
               </a>
               <a 
                 href="/resume.png" 
-                download="Sumit_Sulabh_Resume.png"
+                download="Ankit_Raj_Resume.png"
                 className="flex items-center gap-2 px-6 py-2 bg-[var(--color-neon-blue)] text-black font-bold text-sm rounded-lg hover:bg-white transition-all shadow-[0_0_15px_rgba(0,240,255,0.4)]"
               >
                 <HiDownload size={18} />
@@ -72,7 +72,7 @@ const ResumeModal = ({ isOpen, onClose }) => {
             <div className="max-w-4xl w-full shadow-[0_30px_60px_rgba(0,0,0,0.5)] bg-white rounded-sm overflow-hidden border border-white/10">
               <img 
                 src="/resume.png" 
-                alt="Sumit Sulabh Resume" 
+                alt="Ankit Raj Resume" 
                 className="w-full h-auto object-contain"
                 onError={(e) => {
                   e.target.src = 'https://via.placeholder.com/800x1100?text=Resume+Preview+Not+Available';
